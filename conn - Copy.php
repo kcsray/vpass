@@ -1,4 +1,5 @@
 <?php 
+
 $db_name = "test";
 $mysql_username = "root";
 $mysql_password = "mysql";
@@ -42,7 +43,6 @@ if (!$conn) {
 echo "Connected successfully";
 ?>
 */
-
 
 
 ?>
