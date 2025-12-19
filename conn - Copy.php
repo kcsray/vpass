@@ -6,7 +6,6 @@ $mysql_password = "mysql";
 $server_name = "localhost";
 $conn = mysqli_connect($server_name, $mysql_username, $mysql_password,$db_name);
  
-
 /*
   //   Example (MySQLi Object-Oriented)
 <?php
