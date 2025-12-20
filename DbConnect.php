@@ -1,5 +1,8 @@
   
 <?php 
+
+//  This is a Test file for to test
+
 	class DbConnect {
 		private $host = 'localhost';
 		private $dbName = 'test';
